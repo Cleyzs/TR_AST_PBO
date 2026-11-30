@@ -155,6 +155,7 @@ public class FormLayanan extends javax.swing.JPanel {
 
         tombolHapus.setBackground(new java.awt.Color(255, 0, 0));
         tombolHapus.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        tombolHapus.setForeground(new java.awt.Color(255, 255, 255));
         tombolHapus.setText("Hapus");
         tombolHapus.addActionListener(this::tombolHapusActionPerformed);
 
