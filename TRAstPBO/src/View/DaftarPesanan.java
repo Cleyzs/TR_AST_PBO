@@ -266,12 +266,6 @@ public class DaftarPesanan extends javax.swing.JPanel {
         if (id == null) {
             return;
         }
-        if (javax.swing.JOptionPane.showConfirmDialog(this,
-                "Database hanya menyimpan status, bukan nominal pembayaran atau sisa tagihan. Lanjutkan?",
-                "Keterbatasan pembayaran", javax.swing.JOptionPane.YES_NO_OPTION)
-                != javax.swing.JOptionPane.YES_OPTION) {
-            return;
-        }
         int row = tabel.convertRowIndexToModel(tabel.getSelectedRow());
         String statusSaatIni = String.valueOf(tabel.getModel().getValueAt(row, 5));
         String[] statuses = {"Belum Dibayar", "Lunas"};

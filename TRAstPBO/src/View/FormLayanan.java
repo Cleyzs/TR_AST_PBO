@@ -434,12 +434,6 @@ public class FormLayanan extends javax.swing.JPanel {
         }
     }
 
-    private void simpan() {
-        kosongkanForm();
-        javax.swing.JOptionPane.showMessageDialog(this,
-                "Tombol Simpan ditekan. Controller belum tersedia.");
-    }
-
     // CATATAN CONTROLLER: edit() harus memanggil controller.ubah(getDataForm()).
     private void prosesEdit() {
         if (selectedId == null) {
@@ -457,11 +451,6 @@ public class FormLayanan extends javax.swing.JPanel {
                     "Harga harus berupa angka dan estimasi harus berupa bilangan bulat.",
                     "Input tidak valid", javax.swing.JOptionPane.WARNING_MESSAGE);
         }
-    }
-
-    private void edit() {
-        javax.swing.JOptionPane.showMessageDialog(this,
-                "Tombol Ubah ditekan. Controller belum tersedia.");
     }
 
     // CATATAN CONTROLLER: hapus() harus memanggil controller.hapus(id).
@@ -489,18 +478,6 @@ public class FormLayanan extends javax.swing.JPanel {
             kosongkanForm();
         }
         refreshTabel();
-    }
-
-    private void hapus() {
-        kosongkanForm();
-        javax.swing.JOptionPane.showMessageDialog(this,
-                "Tombol Hapus ditekan. Controller belum tersedia.");
-    }
-
-    // CATATAN CONTROLLER: cari() harus memanggil controller.semua()/cari().
-    private void cari() {
-        javax.swing.JOptionPane.showMessageDialog(this,
-                "Pencarian: " + fieldCari.getText() + " (controller belum tersedia).");
     }
     
     // Variables declaration - do not modify//GEN-BEGIN:variables

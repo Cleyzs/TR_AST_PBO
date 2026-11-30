@@ -163,7 +163,7 @@ public class PesananController {
             if (!statusBaru.equals(pesanan.getStatusPembayaran())) {
                 pesananDAO.updateStatusPembayaran(id, statusBaru);
             }
-            info("Status pembayaran diperbarui. Nominal pembayaran tidak disimpan karena kolomnya belum tersedia di database.");
+            info("Status pembayaran berhasil diperbaharui");
         } catch (SQLException e) {
             error("Gagal memperbarui status pembayaran: " + e.getMessage());
         }
