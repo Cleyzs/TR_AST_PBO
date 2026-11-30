@@ -447,7 +447,8 @@ public class MenuUtama extends javax.swing.JFrame {
             tombol[i].setBackground(aktif
                     ? java.awt.Color.decode("#A0D8EF") : new java.awt.Color(0,0,0,0));
             tombol[i].setForeground(aktif
-                    ? java.awt.Color.decode("#1F4650") : java.awt.Color.decode("#FFFFF2"));
+                    ? java.awt.Color.decode("#1F4650")
+                    : java.awt.Color.decode("#3A7B8B")); 
             tombol[i].setFont(new java.awt.Font("Segoe UI",
                     aktif ? java.awt.Font.BOLD : java.awt.Font.PLAIN, 14));
             tombol[i].repaint();
