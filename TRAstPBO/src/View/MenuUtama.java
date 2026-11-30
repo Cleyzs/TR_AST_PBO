@@ -95,11 +95,12 @@ public class MenuUtama extends javax.swing.JFrame {
         panelSidebar.setPreferredSize(new java.awt.Dimension(210, 600));
         panelSidebar.setLayout(new java.awt.BorderLayout());
 
-        tombolKeluar.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        tombolKeluar.setBackground(new java.awt.Color(204, 0, 0));
+        tombolKeluar.setFont(new java.awt.Font("Segoe UI", 1, 13)); // NOI18N
+        tombolKeluar.setForeground(new java.awt.Color(255, 255, 255));
         tombolKeluar.setText("Keluar");
         tombolKeluar.setBorder(javax.swing.BorderFactory.createEmptyBorder(10, 14, 6, 14));
         tombolKeluar.setBorderPainted(false);
-        tombolKeluar.setContentAreaFilled(false);
         tombolKeluar.setFocusPainted(false);
         tombolKeluar.addActionListener(this::tombolKeluarActionPerformed);
         panelSidebar.add(tombolKeluar, java.awt.BorderLayout.PAGE_END);
@@ -124,6 +125,7 @@ public class MenuUtama extends javax.swing.JFrame {
         menuDashboard.addActionListener(this::menuDashboardActionPerformed);
         panelMenu.add(menuDashboard);
 
+        menuLaporan.setBackground(new java.awt.Color(58, 123, 139));
         menuLaporan.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         menuLaporan.setForeground(new java.awt.Color(58, 123, 139));
         menuLaporan.setText("Laporan Pendapatan");

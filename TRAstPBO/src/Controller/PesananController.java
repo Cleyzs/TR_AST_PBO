@@ -22,18 +22,13 @@ public class PesananController {
     private static final String STATUS_DIBATALKAN = "Dibatalkan";
 
     private static final String BAYAR_BELUM = "Belum Dibayar";
-    private static final String BAYAR_SEBAGIAN = "Dibayar Sebagian";
     private static final String BAYAR_LUNAS = "Lunas";
 
     private final PesananDAO pesananDAO = new PesananDAO();
     private final PelangganDAO pelangganDAO = new PelangganDAO();
     private final LayananDAO layananDAO = new LayananDAO();
 
-    public double hitungPratinjau(double jumlah, Layanan layanan, boolean express) {
-        if (express) {
-            throw new UnsupportedOperationException("Perhitungan Express belum tersedia.");
-        }
-
+    public double hitungPratinjau(double jumlah, Layanan layanan) {
         validasiJumlah(jumlah);
         if (layanan == null || layanan.getIdLayanan() == null || layanan.getIdLayanan().trim().isEmpty()) {
             throw new IllegalArgumentException("Pilih layanan yang valid.");
@@ -285,7 +280,6 @@ public class PesananController {
         }
         switch (status.trim()) {
             case BAYAR_BELUM:
-            case BAYAR_SEBAGIAN:
             case BAYAR_LUNAS:
                 return true;
             default:

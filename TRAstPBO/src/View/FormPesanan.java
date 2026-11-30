@@ -22,10 +22,6 @@ public class FormPesanan extends javax.swing.JPanel {
     initComponents();
     perbaikiLayout();   // <- baris baru
     fieldEstimasi.setEditable(false);
-    checkExpress.setSelected(false);
-    checkExpress.setEnabled(false);
-    checkExpress.setText("Express (belum tersedia)");
-    checkExpress.setToolTipText("Tarif dan rumus Express belum ditetapkan.");
     aturRendererCombo();
     addComponentListener(new java.awt.event.ComponentAdapter() {
         @Override
@@ -60,8 +56,7 @@ public class FormPesanan extends javax.swing.JPanel {
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(jLabel6)
                             .addComponent(fieldEstimasi, javax.swing.GroupLayout.DEFAULT_SIZE, 200, Short.MAX_VALUE)))
-                    .addComponent(checkExpress, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(19, 19, 19))
+                .addGap(19, 19, 19)))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -86,8 +81,6 @@ public class FormPesanan extends javax.swing.JPanel {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(fieldEstimasi, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(fieldBerat, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(30, 30, 30)
-                .addComponent(checkExpress, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(20, Short.MAX_VALUE))
         );
 
@@ -177,7 +170,6 @@ public class FormPesanan extends javax.swing.JPanel {
         jLabel5 = new javax.swing.JLabel();
         jLabel6 = new javax.swing.JLabel();
         fieldEstimasi = new javax.swing.JTextField();
-        checkExpress = new javax.swing.JCheckBox();
         fieldBerat = new javax.swing.JTextField();
         kartuKanan = new javax.swing.JPanel();
         jLabel7 = new javax.swing.JLabel();
@@ -198,14 +190,14 @@ public class FormPesanan extends javax.swing.JPanel {
         jLabel3.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jLabel3.setText("Pelanggan");
 
-        comboPelanggan.setModel(new javax.swing.DefaultComboBoxModel<Model.Pelanggan>());
+        comboPelanggan.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pelanggan 1", "Pelanggan 2" }));
         comboPelanggan.addActionListener(this::comboPelangganActionPerformed);
 
         tombolTambahPelanggan.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolTambahPelanggan.setText("+ Tambah Pelanggan Baru");
         tombolTambahPelanggan.addActionListener(this::tombolTambahPelangganActionPerformed);
 
-        comboLayanan.setModel(new javax.swing.DefaultComboBoxModel<Model.Layanan>());
+        comboLayanan.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Cuci Setrika" }));
         comboLayanan.addActionListener(this::comboLayananActionPerformed);
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
@@ -218,9 +210,6 @@ public class FormPesanan extends javax.swing.JPanel {
         jLabel6.setText("Estimasi selesai");
 
         fieldEstimasi.setText("-");
-
-        checkExpress.setText("Layanan Express");
-        checkExpress.addActionListener(this::checkExpressActionPerformed);
 
         fieldBerat.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyReleased(java.awt.event.KeyEvent evt) {
@@ -245,18 +234,16 @@ public class FormPesanan extends javax.swing.JPanel {
                         .addComponent(jLabel6)
                         .addGap(221, 221, 221))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                .addComponent(comboLayanan, javax.swing.GroupLayout.PREFERRED_SIZE, 545, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addComponent(jLabel3)
-                                .addComponent(comboPelanggan, javax.swing.GroupLayout.PREFERRED_SIZE, 545, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addComponent(tombolTambahPelanggan)
-                                .addComponent(jLabel4)
-                                .addGroup(jPanel1Layout.createSequentialGroup()
-                                    .addComponent(fieldBerat, javax.swing.GroupLayout.PREFERRED_SIZE, 108, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addGap(142, 142, 142)
-                                    .addComponent(fieldEstimasi)))
-                            .addComponent(checkExpress, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(comboLayanan, javax.swing.GroupLayout.PREFERRED_SIZE, 545, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jLabel3)
+                            .addComponent(comboPelanggan, javax.swing.GroupLayout.PREFERRED_SIZE, 545, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(tombolTambahPelanggan)
+                            .addComponent(jLabel4)
+                            .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addComponent(fieldBerat, javax.swing.GroupLayout.PREFERRED_SIZE, 108, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(142, 142, 142)
+                                .addComponent(fieldEstimasi)))
                         .addContainerGap(19, Short.MAX_VALUE))))
         );
         jPanel1Layout.setVerticalGroup(
@@ -282,9 +269,7 @@ public class FormPesanan extends javax.swing.JPanel {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(fieldEstimasi, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(fieldBerat, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(46, 46, 46)
-                .addComponent(checkExpress, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(119, Short.MAX_VALUE))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         kartuKanan.setBackground(new java.awt.Color(160, 216, 239));
@@ -306,6 +291,7 @@ public class FormPesanan extends javax.swing.JPanel {
         jLabel9.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         jLabel9.setText("Rp.0");
 
+        tombolSimpan.setBackground(new java.awt.Color(0, 255, 0));
         tombolSimpan.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         tombolSimpan.setText("Simpan & Cetak Nota");
         tombolSimpan.addActionListener(this::tombolSimpanActionPerformed);
@@ -342,7 +328,7 @@ public class FormPesanan extends javax.swing.JPanel {
                 .addComponent(jLabel7)
                 .addGap(33, 33, 33)
                 .addComponent(areaRincian, javax.swing.GroupLayout.PREFERRED_SIZE, 163, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 151, Short.MAX_VALUE)
                 .addGroup(kartuKananLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel8, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -404,10 +390,6 @@ public class FormPesanan extends javax.swing.JPanel {
     private void comboLayananActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_comboLayananActionPerformed
         updatePreview();
     }//GEN-LAST:event_comboLayananActionPerformed
-
-    private void checkExpressActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_checkExpressActionPerformed
-        updatePreview();
-    }//GEN-LAST:event_checkExpressActionPerformed
 
     // CATATAN CONTROLLER: tambahkan field PesananController di sini setelah tersedia.
     // private final Controller.PesananController controller =
@@ -509,7 +491,7 @@ public class FormPesanan extends javax.swing.JPanel {
                     throw new IllegalArgumentException("Jumlah layanan Pcs harus bilangan bulat.");
                 }
                 double total = pesananController.hitungPratinjau(
-                        jumlah, layanan, checkExpress.isSelected());
+                        jumlah, layanan);
                 jLabel9.setText(formatRupiah(total));
                 jTextArea1.setText("Pelanggan : " + (pelanggan == null ? "-" : pelanggan.getNama())
                         + "\nLayanan   : " + layanan.getNamaLayanan()
@@ -523,31 +505,6 @@ public class FormPesanan extends javax.swing.JPanel {
                 jLabel9.setText("Rp 0");
                 jTextArea1.setText(e.getMessage());
             }
-        }
-
-        private void hitungUlang() {
-            String beratTeks = fieldBerat.getText().trim();
-            Object layanan = comboLayanan.getSelectedItem();
-
-            if (beratTeks.isEmpty()) {
-                jLabel9.setText("Rp.0");
-                jTextArea1.setText("Masukkan berat dulu.");
-                return;
-            }
-            if (layanan == null) {
-                jLabel9.setText("Rp.0");
-                jTextArea1.setText("Pilih layanan dulu.");
-                return;
-            }
-
-            // CATATAN CONTROLLER: total harus dihitung controller.hitungPratinjau(...).
-            // double total = controller.hitungPratinjau(
-            //         beratTeks, layanan.toString(), checkExpress.isSelected());
-            jTextArea1.setText(
-                    "Berat      : " + beratTeks + " " + SATUAN
-                    + "\nLayanan    : " + layanan.toString()
-                    + "\nExpress    : " + (checkExpress.isSelected() ? "Ya" : "Tidak")
-                    + "\nEstimasi   : " + fieldEstimasi.getText());
         }
 
         private void simpanPesananTerhubung() {
@@ -586,28 +543,11 @@ public class FormPesanan extends javax.swing.JPanel {
             }
         }
 
-        private void simpanPesanan() {
-            String berat = fieldBerat.getText().trim();
-            Object pelanggan = comboPelanggan.getSelectedItem();
-            Object layanan = comboLayanan.getSelectedItem();
 
-            if (berat.isEmpty() || pelanggan == null || layanan == null) {
-                javax.swing.JOptionPane.showMessageDialog(this,
-                        "Lengkapi berat, pelanggan, dan layanan.");
-                return;
-            }
-
-            // CATATAN CONTROLLER: simpan pesanan lewat controller.simpan(...),
-            // lalu tampilkan nota: new Nota(id).setVisible(true);
-            javax.swing.JOptionPane.showMessageDialog(this,
-                    "Tombol Simpan ditekan. Controller belum tersedia.");
-        }    
-    
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JScrollPane areaRincian;
-    private javax.swing.JCheckBox checkExpress;
-    private javax.swing.JComboBox<Model.Layanan> comboLayanan;
-    private javax.swing.JComboBox<Model.Pelanggan> comboPelanggan;
+    private javax.swing.JComboBox<Object> comboLayanan;
+    private javax.swing.JComboBox<Object> comboPelanggan;
     private javax.swing.JTextField fieldBerat;
     private javax.swing.JTextField fieldEstimasi;
     private javax.swing.JLabel jLabel1;

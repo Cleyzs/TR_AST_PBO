@@ -27,16 +27,11 @@
                   <Component id="kartuTabel" max="32767" attributes="0"/>
                   <Group type="102" alignment="0" attributes="0">
                       <Component id="judulHalaman" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace max="32767" attributes="0"/>
+                      <EmptySpace pref="240" max="32767" attributes="0"/>
                       <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
-                      <Component id="jLabel2" min="-2" max="-2" attributes="0"/>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="fieldJumlahBayar" min="-2" pref="151" max="-2" attributes="0"/>
-                      <EmptySpace max="-2" attributes="0"/>
-                      <Component id="labelSisa" min="-2" pref="168" max="-2" attributes="0"/>
-                      <EmptySpace pref="133" max="32767" attributes="0"/>
+                      <EmptySpace max="32767" attributes="0"/>
                       <Component id="tombolUbahStatus" min="-2" max="-2" attributes="0"/>
                       <EmptySpace type="separate" max="-2" attributes="0"/>
                       <Component id="tombolUpdatePembayaran" min="-2" max="-2" attributes="0"/>
@@ -60,9 +55,6 @@
               <Component id="kartuTabel" max="32767" attributes="0"/>
               <EmptySpace type="separate" max="-2" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
-                  <Component id="fieldJumlahBayar" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
-                  <Component id="jLabel2" alignment="3" min="-2" pref="34" max="-2" attributes="0"/>
-                  <Component id="labelSisa" alignment="3" min="-2" pref="34" max="-2" attributes="0"/>
                   <Component id="tombolUbahStatus" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
                   <Component id="tombolUpdatePembayaran" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
                   <Component id="tombolLihatNota" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
@@ -151,16 +143,6 @@
         </Component>
       </SubComponents>
     </Container>
-    <Component class="javax.swing.JTextField" name="fieldJumlahBayar">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="0"/>
-      </Properties>
-    </Component>
-    <Component class="javax.swing.JLabel" name="jLabel2">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="Jumlah dibayar"/>
-      </Properties>
-    </Component>
     <Component class="javax.swing.JButton" name="tombolUbahStatus">
       <Properties>
         <Property name="text" type="java.lang.String" value="Ubah Status"/>
@@ -180,11 +162,6 @@
     <Component class="javax.swing.JButton" name="tombolLihatNota">
       <Properties>
         <Property name="text" type="java.lang.String" value="Lihat Nota"/>
-      </Properties>
-    </Component>
-    <Component class="javax.swing.JLabel" name="labelSisa">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="Sisa Tagihan: "/>
       </Properties>
     </Component>
     <Container class="javax.swing.JPanel" name="kartuTabel">

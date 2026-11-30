@@ -105,7 +105,6 @@
                           <Component id="labelEstimasi" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="labelTanggalMasuk" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="labelTotal" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="labelBiayaExpress" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="labelBerat" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="labelLayanan" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Component id="labelTeleponAlamat" alignment="0" min="-2" max="-2" attributes="0"/>
@@ -126,9 +125,11 @@
                               <Component id="jLabel18" alignment="0" pref="74" max="32767" attributes="0"/>
                           </Group>
                           <Component id="jLabel23" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="jLabel24" alignment="0" min="-2" max="-2" attributes="0"/>
-                          <Component id="jLabel26" alignment="0" min="-2" pref="63" max="-2" attributes="0"/>
                           <Component id="jLabel25" alignment="0" min="-2" pref="110" max="-2" attributes="0"/>
+                          <Group type="103" alignment="0" groupAlignment="1" max="-2" attributes="0">
+                              <Component id="jLabel26" alignment="0" max="32767" attributes="0"/>
+                              <Component id="jLabel24" alignment="0" max="32767" attributes="0"/>
+                          </Group>
                       </Group>
                       <EmptySpace pref="78" max="32767" attributes="0"/>
                   </Group>
@@ -161,11 +162,6 @@
                       <Group type="103" groupAlignment="3" attributes="0">
                           <Component id="labelBerat" alignment="3" min="-2" max="-2" attributes="0"/>
                           <Component id="jLabel19" alignment="3" min="-2" max="-2" attributes="0"/>
-                      </Group>
-                      <EmptySpace type="separate" max="-2" attributes="0"/>
-                      <Group type="103" groupAlignment="3" attributes="0">
-                          <Component id="labelBiayaExpress" alignment="3" min="-2" max="-2" attributes="0"/>
-                          <Component id="jLabel21" alignment="3" min="-2" max="-2" attributes="0"/>
                       </Group>
                       <EmptySpace type="separate" max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="3" attributes="0">
@@ -241,14 +237,6 @@
                   <Font name="Segoe UI" size="12" style="1"/>
                 </Property>
                 <Property name="text" type="java.lang.String" value="Layanan"/>
-              </Properties>
-            </Component>
-            <Component class="javax.swing.JLabel" name="labelBiayaExpress">
-              <Properties>
-                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
-                  <Font name="Segoe UI" size="12" style="1"/>
-                </Property>
-                <Property name="text" type="java.lang.String" value="Biaya Express"/>
               </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="labelTanggalMasuk">
@@ -346,7 +334,7 @@
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel24">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Dibayar Sebagian"/>
+                <Property name="text" type="java.lang.String" value="Belum Dibayar"/>
               </Properties>
             </Component>
             <Component class="javax.swing.JLabel" name="jLabel25">
@@ -371,6 +359,9 @@
         </Component>
         <Component class="javax.swing.JButton" name="tombolCetak">
           <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="0" green="cc" red="0" type="rgb"/>
+            </Property>
             <Property name="text" type="java.lang.String" value="Cetak Nota"/>
           </Properties>
           <Events>

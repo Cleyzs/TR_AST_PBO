@@ -135,14 +135,16 @@ public class FormLayanan extends javax.swing.JPanel {
         labelSatuan.setText("Satuan");
 
         comboSatuan.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "kg", "pcs" }));
+        comboSatuan.addActionListener(this::comboSatuanActionPerformed);
 
         labelEstimasi.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        labelEstimasi.setText("Estimasi (jam)");
+        labelEstimasi.setText("Estimasi (hari)");
 
         tombolKosongkan.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolKosongkan.setText("Kosongkan");
         tombolKosongkan.addActionListener(this::tombolKosongkanActionPerformed);
 
+        tombolSimpan.setBackground(new java.awt.Color(0, 255, 0));
         tombolSimpan.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolSimpan.setText("Simpan");
         tombolSimpan.addActionListener(this::tombolSimpanActionPerformed);
@@ -151,6 +153,7 @@ public class FormLayanan extends javax.swing.JPanel {
         tombolEdit.setText("Edit");
         tombolEdit.addActionListener(this::tombolEditActionPerformed);
 
+        tombolHapus.setBackground(new java.awt.Color(255, 0, 0));
         tombolHapus.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolHapus.setText("Hapus");
         tombolHapus.addActionListener(this::tombolHapusActionPerformed);
@@ -239,7 +242,7 @@ public class FormLayanan extends javax.swing.JPanel {
                 {null, null, null, null, null}
             },
             new String [] {
-                "ID", "Nama Layanan", "Harga", "Satuan", "Estimasi (jam)"
+                "ID", "Nama Layanan", "Harga", "Satuan", "Estimasi (hari)"
             }
         ));
         tabel.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -329,6 +332,10 @@ public class FormLayanan extends javax.swing.JPanel {
     private void tabelMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tabelMouseClicked
         isiFormDariBaris();
     }//GEN-LAST:event_tabelMouseClicked
+
+    private void comboSatuanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_comboSatuanActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_comboSatuanActionPerformed
 
     // CATATAN CONTROLLER: tambahkan field LayananController di sini setelah tersedia.
     // private final Controller.LayananController controller =

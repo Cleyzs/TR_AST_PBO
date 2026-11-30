@@ -79,20 +79,17 @@
                           <EmptySpace min="-2" pref="221" max="-2" attributes="0"/>
                       </Group>
                       <Group type="102" attributes="0">
-                          <Group type="103" groupAlignment="0" attributes="0">
-                              <Group type="103" groupAlignment="0" max="-2" attributes="0">
-                                  <Component id="comboLayanan" min="-2" pref="545" max="-2" attributes="0"/>
-                                  <Component id="jLabel3" min="-2" max="-2" attributes="0"/>
-                                  <Component id="comboPelanggan" min="-2" pref="545" max="-2" attributes="0"/>
-                                  <Component id="tombolTambahPelanggan" alignment="0" min="-2" max="-2" attributes="0"/>
-                                  <Component id="jLabel4" alignment="0" min="-2" max="-2" attributes="0"/>
-                                  <Group type="102" attributes="0">
-                                      <Component id="fieldBerat" min="-2" pref="108" max="-2" attributes="0"/>
-                                      <EmptySpace min="-2" pref="142" max="-2" attributes="0"/>
-                                      <Component id="fieldEstimasi" max="32767" attributes="0"/>
-                                  </Group>
+                          <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                              <Component id="comboLayanan" min="-2" pref="545" max="-2" attributes="0"/>
+                              <Component id="jLabel3" min="-2" max="-2" attributes="0"/>
+                              <Component id="comboPelanggan" min="-2" pref="545" max="-2" attributes="0"/>
+                              <Component id="tombolTambahPelanggan" alignment="0" min="-2" max="-2" attributes="0"/>
+                              <Component id="jLabel4" alignment="0" min="-2" max="-2" attributes="0"/>
+                              <Group type="102" attributes="0">
+                                  <Component id="fieldBerat" min="-2" pref="108" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="142" max="-2" attributes="0"/>
+                                  <Component id="fieldEstimasi" max="32767" attributes="0"/>
                               </Group>
-                              <Component id="checkExpress" min="-2" pref="172" max="-2" attributes="0"/>
                           </Group>
                           <EmptySpace pref="19" max="32767" attributes="0"/>
                       </Group>
@@ -125,9 +122,7 @@
                       <Component id="fieldEstimasi" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
                       <Component id="fieldBerat" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
                   </Group>
-                  <EmptySpace min="-2" pref="46" max="-2" attributes="0"/>
-                  <Component id="checkExpress" min="-2" pref="35" max="-2" attributes="0"/>
-                  <EmptySpace pref="119" max="32767" attributes="0"/>
+                  <EmptySpace max="32767" attributes="0"/>
               </Group>
           </Group>
         </DimensionLayout>
@@ -162,7 +157,7 @@
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="comboPelangganActionPerformed"/>
           </Events>
           <AuxValues>
-            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;Object&gt;"/>
           </AuxValues>
         </Component>
         <Component class="javax.swing.JButton" name="tombolTambahPelanggan">
@@ -179,9 +174,8 @@
         <Component class="javax.swing.JComboBox" name="comboLayanan">
           <Properties>
             <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
-              <StringArray count="2">
-                <StringItem index="0" value="Cuci Express"/>
-                <StringItem index="1" value="Cuci Setrika"/>
+              <StringArray count="1">
+                <StringItem index="0" value="Cuci Setrika"/>
               </StringArray>
             </Property>
           </Properties>
@@ -189,7 +183,7 @@
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="comboLayananActionPerformed"/>
           </Events>
           <AuxValues>
-            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;Object&gt;"/>
           </AuxValues>
         </Component>
         <Component class="javax.swing.JLabel" name="jLabel4">
@@ -220,14 +214,6 @@
           <Properties>
             <Property name="text" type="java.lang.String" value="-"/>
           </Properties>
-        </Component>
-        <Component class="javax.swing.JCheckBox" name="checkExpress">
-          <Properties>
-            <Property name="text" type="java.lang.String" value="Layanan Express"/>
-          </Properties>
-          <Events>
-            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="checkExpressActionPerformed"/>
-          </Events>
         </Component>
         <Component class="javax.swing.JTextField" name="fieldBerat">
           <Events>
@@ -283,7 +269,7 @@
                   <Component id="jLabel7" min="-2" max="-2" attributes="0"/>
                   <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
                   <Component id="areaRincian" min="-2" pref="163" max="-2" attributes="0"/>
-                  <EmptySpace max="32767" attributes="0"/>
+                  <EmptySpace pref="151" max="32767" attributes="0"/>
                   <Group type="103" groupAlignment="3" attributes="0">
                       <Component id="jLabel8" alignment="3" min="-2" pref="38" max="-2" attributes="0"/>
                       <Component id="jLabel9" alignment="3" min="-2" pref="35" max="-2" attributes="0"/>
@@ -343,6 +329,9 @@
         </Component>
         <Component class="javax.swing.JButton" name="tombolSimpan">
           <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="0" green="ff" red="0" type="rgb"/>
+            </Property>
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI" size="14" style="1"/>
             </Property>

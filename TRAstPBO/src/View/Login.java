@@ -99,7 +99,9 @@ public class Login extends javax.swing.JFrame {
         fieldPassword.setPreferredSize(new java.awt.Dimension(73, 22));
         fieldPassword.addActionListener(this::fieldPasswordActionPerformed);
 
+        tombolMasuk.setBackground(new java.awt.Color(31, 70, 80));
         tombolMasuk.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        tombolMasuk.setForeground(new java.awt.Color(255, 255, 242));
         tombolMasuk.setText("Masuk");
         tombolMasuk.addActionListener(this::tombolMasukActionPerformed);
 
@@ -158,20 +160,9 @@ public class Login extends javax.swing.JFrame {
         return new String(fieldPassword.getPassword());
     }
 
-    public void tampilkanPesan(String pesan) {
-        javax.swing.JOptionPane.showMessageDialog(this, pesan, "Informasi",
-                javax.swing.JOptionPane.INFORMATION_MESSAGE);
-    }
-
     public void tampilkanError(String pesan) {
         javax.swing.JOptionPane.showMessageDialog(this, pesan, "Login Gagal",
                 javax.swing.JOptionPane.ERROR_MESSAGE);
-    }
-
-    public void kosongkanForm() {
-        fieldUsername.setText("");
-        fieldPassword.setText("");
-        fieldUsername.requestFocusInWindow();
     }
 
     private void prosesLogin() {

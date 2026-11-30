@@ -342,19 +342,6 @@ public RiwayatPelanggan() {
         jLabel10.setText(String.valueOf(hasil[3]));
     }
 
-    private void pilihPelanggan() {
-        Object pilihan = comboPelanggan.getSelectedItem();
-        if (pilihan == null) return;
-
-        // CATATAN CONTROLLER: ambil profil & riwayat dari Controller:
-        // Model.Pelanggan p = pelangganController.cariByNama(pilihan.toString());
-        // Object[] hasil = laporanController.riwayatPelanggan(p.getIdPelanggan());
-        // lalu isi jLabel4 (nama), jLabel8 (telepon), jLabel6 (alamat),
-        // jLabel10 (jumlah), dan isiTabel(...) dengan data dari Controller.
-        javax.swing.JOptionPane.showMessageDialog(this,
-                "Pelanggan: " + pilihan + " (controller belum tersedia).");
-    }
-
     /** CATATAN CONTROLLER: Controller mengisi tabel lewat method ini dengan Object[][]. */
     public void setDataTabel(Object[][] data) {
         javax.swing.table.DefaultTableModel m =

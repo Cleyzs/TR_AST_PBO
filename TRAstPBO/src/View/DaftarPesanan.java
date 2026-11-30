@@ -25,11 +25,6 @@ public class DaftarPesanan extends javax.swing.JPanel {
                 return false;
             }
         });
-        fieldJumlahBayar.setEditable(false);
-        fieldJumlahBayar.setText("");
-        jLabel2.setText("Nominal tidak disimpan (ubah status saja)");
-        labelSisa.setText("Sisa tagihan tidak tersedia");
-        tombolUpdatePembayaran.setText("Ubah Status Bayar");
         javax.swing.ButtonGroup filter = new javax.swing.ButtonGroup();
         filter.add(chipSemua);
         filter.add(chipDiterima);
@@ -67,12 +62,9 @@ public class DaftarPesanan extends javax.swing.JPanel {
         chipDicuci = new javax.swing.JToggleButton();
         chipDisetrika = new javax.swing.JToggleButton();
         chipSiap = new javax.swing.JToggleButton();
-        fieldJumlahBayar = new javax.swing.JTextField();
-        jLabel2 = new javax.swing.JLabel();
         tombolUbahStatus = new javax.swing.JButton();
         tombolUpdatePembayaran = new javax.swing.JButton();
         tombolLihatNota = new javax.swing.JButton();
-        labelSisa = new javax.swing.JLabel();
         kartuTabel = new javax.swing.JPanel();
         scrollTabel = new javax.swing.JScrollPane();
         tabel = new javax.swing.JTable();
@@ -125,10 +117,6 @@ public class DaftarPesanan extends javax.swing.JPanel {
                 .addGap(15, 15, 15))
         );
 
-        fieldJumlahBayar.setText("0");
-
-        jLabel2.setText("Jumlah dibayar");
-
         tombolUbahStatus.setText("Ubah Status");
         tombolUbahStatus.addActionListener(this::tombolUbahStatusActionPerformed);
 
@@ -136,8 +124,6 @@ public class DaftarPesanan extends javax.swing.JPanel {
         tombolUpdatePembayaran.addActionListener(this::tombolUpdatePembayaranActionPerformed);
 
         tombolLihatNota.setText("Lihat Nota");
-
-        labelSisa.setText("Sisa Tagihan: ");
 
         tabel.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -173,15 +159,10 @@ public class DaftarPesanan extends javax.swing.JPanel {
                     .addComponent(kartuTabel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
                         .addComponent(judulHalaman)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 240, Short.MAX_VALUE)
                         .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
-                        .addComponent(jLabel2)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(fieldJumlahBayar, javax.swing.GroupLayout.PREFERRED_SIZE, 151, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(labelSisa, javax.swing.GroupLayout.PREFERRED_SIZE, 168, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 133, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addComponent(tombolUbahStatus)
                         .addGap(18, 18, 18)
                         .addComponent(tombolUpdatePembayaran)
@@ -200,9 +181,6 @@ public class DaftarPesanan extends javax.swing.JPanel {
                 .addComponent(kartuTabel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(fieldJumlahBayar, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel2, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(labelSisa, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(tombolUbahStatus, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(tombolUpdatePembayaran, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(tombolLihatNota, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -296,7 +274,7 @@ public class DaftarPesanan extends javax.swing.JPanel {
         }
         int row = tabel.convertRowIndexToModel(tabel.getSelectedRow());
         String statusSaatIni = String.valueOf(tabel.getModel().getValueAt(row, 5));
-        String[] statuses = {"Belum Dibayar", "Dibayar Sebagian", "Lunas"};
+        String[] statuses = {"Belum Dibayar", "Lunas"};
         String statusBaru = (String) javax.swing.JOptionPane.showInputDialog(this,
                 "Pilih status pembayaran:", "Ubah Status Bayar",
                 javax.swing.JOptionPane.QUESTION_MESSAGE, null, statuses, statusSaatIni);
@@ -320,12 +298,9 @@ public class DaftarPesanan extends javax.swing.JPanel {
     private javax.swing.JToggleButton chipDiterima;
     private javax.swing.JToggleButton chipSemua;
     private javax.swing.JToggleButton chipSiap;
-    private javax.swing.JTextField fieldJumlahBayar;
-    private javax.swing.JLabel jLabel2;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JLabel judulHalaman;
     private javax.swing.JPanel kartuTabel;
-    private javax.swing.JLabel labelSisa;
     private javax.swing.JScrollPane scrollTabel;
     private javax.swing.JTable tabel;
     private javax.swing.JButton tombolLihatNota;

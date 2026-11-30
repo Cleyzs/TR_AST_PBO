@@ -101,6 +101,7 @@ public class FormPelanggan extends javax.swing.JPanel {
         tombolKosongkan.setText("Kosongkan");
         tombolKosongkan.addActionListener(this::tombolKosongkanActionPerformed);
 
+        tombolSimpan.setBackground(new java.awt.Color(0, 255, 0));
         tombolSimpan.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolSimpan.setText("Simpan");
         tombolSimpan.addActionListener(this::tombolSimpanActionPerformed);
@@ -109,6 +110,7 @@ public class FormPelanggan extends javax.swing.JPanel {
         tombolEdit.setText("Edit");
         tombolEdit.addActionListener(this::tombolEditActionPerformed);
 
+        tombolHapus.setBackground(new java.awt.Color(255, 0, 0));
         tombolHapus.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         tombolHapus.setText("Hapus");
         tombolHapus.addActionListener(this::tombolHapusActionPerformed);
