@@ -391,18 +391,6 @@ public class FormPesanan extends javax.swing.JPanel {
         updatePreview();
     }//GEN-LAST:event_comboLayananActionPerformed
 
-    // CATATAN CONTROLLER: tambahkan field PesananController di sini setelah tersedia.
-    // private final Controller.PesananController controller =
-    //         new Controller.PesananController();
-
-    /**
-     * Satuan laundry selalu KG — tidak ada pilihan pcs.
-     */
-    private static final String SATUAN = "kg";
-
-    // CATATAN CONTROLLER: muatCombo() harus mengisi combo dari Controller:
-    //   controller.semuaNamaPelanggan() -> comboPelanggan
-    //   controller.semuaNamaLayanan()   -> comboLayanan
     private void aturRendererCombo() {
         comboPelanggan.setRenderer(new javax.swing.DefaultListCellRenderer() {
             @Override
