@@ -40,10 +40,10 @@ public class Nota extends javax.swing.JFrame {
 
     private String idPesanan;
 
-    /** Controller mengisi nota lewat method ini (Object[] berisi 12 nilai). */
+    /** Controller mengisi nota lewat method ini (Object[] berisi minimal 10 nilai). */
     public void setDataNota(Object[] data) {
-        if (data == null || data.length < 12) {
-            data = new Object[12];
+        if (data == null || data.length < 10) {
+            data = new Object[10];
             java.util.Arrays.fill(data, "Tidak tersedia");
         }
         jLabel14.setText(String.valueOf(data[0]));  // Nomor Pesanan
@@ -55,8 +55,8 @@ public class Nota extends javax.swing.JFrame {
         jLabel22.setText(String.valueOf(data[7]));  // Tanggal Masuk
         jLabel23.setText(String.valueOf(data[8]));  // Estimasi Selesai
         jLabel24.setText(String.valueOf(data[9]));  // Status Pembayaran
-        jLabel26.setText(String.valueOf(data[10])); // Sisa Tagihan
-        jLabel25.setText(String.valueOf(data[11])); // Pegawai
+        
+        
     }
 
     /**
@@ -77,9 +77,7 @@ public class Nota extends javax.swing.JFrame {
         labelLayanan = new javax.swing.JLabel();
         labelTanggalMasuk = new javax.swing.JLabel();
         labelEstimasi = new javax.swing.JLabel();
-        labelSisa = new javax.swing.JLabel();
         labelStatusBayar = new javax.swing.JLabel();
-        labelPegawai = new javax.swing.JLabel();
         labelNomor = new javax.swing.JLabel();
         jLabel14 = new javax.swing.JLabel();
         jLabel16 = new javax.swing.JLabel();
@@ -87,11 +85,10 @@ public class Nota extends javax.swing.JFrame {
         jLabel18 = new javax.swing.JLabel();
         jLabel19 = new javax.swing.JLabel();
         jLabel20 = new javax.swing.JLabel();
+        jLabel21 = new javax.swing.JLabel();
         jLabel22 = new javax.swing.JLabel();
         jLabel23 = new javax.swing.JLabel();
         jLabel24 = new javax.swing.JLabel();
-        jLabel25 = new javax.swing.JLabel();
-        jLabel26 = new javax.swing.JLabel();
         tombolTutup = new javax.swing.JButton();
         tombolCetak = new javax.swing.JButton();
         jLabel1 = new javax.swing.JLabel();
@@ -125,14 +122,8 @@ public class Nota extends javax.swing.JFrame {
         labelEstimasi.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         labelEstimasi.setText("Estimasi Selesai");
 
-        labelSisa.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        labelSisa.setText("Sisa Tagihan");
-
         labelStatusBayar.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         labelStatusBayar.setText("Status Pembayaran");
-
-        labelPegawai.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
-        labelPegawai.setText("Pegawai");
 
         labelNomor.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         labelNomor.setText("Nomor Pesanan");
@@ -149,16 +140,13 @@ public class Nota extends javax.swing.JFrame {
 
         jLabel20.setText("Rp 31.500");
 
+        jLabel21.setText("Rp 10.500");
 
         jLabel22.setText("20-11-2026");
 
         jLabel23.setText("21-11-2026");
 
         jLabel24.setText("Belum Dibayar");
-
-        jLabel25.setText("Contoh Pegawai A");
-
-        jLabel26.setText("Rp 11.500");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -168,8 +156,6 @@ public class Nota extends javax.swing.JFrame {
                 .addGap(23, 23, 23)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(labelNomor)
-                    .addComponent(labelPegawai)
-                    .addComponent(labelSisa)
                     .addComponent(labelStatusBayar)
                     .addComponent(labelEstimasi)
                     .addComponent(labelTanggalMasuk)
@@ -184,21 +170,18 @@ public class Nota extends javax.swing.JFrame {
                     .addComponent(jLabel14, javax.swing.GroupLayout.PREFERRED_SIZE, 65, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel16)
                     .addComponent(jLabel17, javax.swing.GroupLayout.PREFERRED_SIZE, 206, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel20, javax.swing.GroupLayout.PREFERRED_SIZE, 62, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabel20, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                         .addComponent(jLabel22, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addComponent(jLabel18, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 74, Short.MAX_VALUE))
                     .addComponent(jLabel23)
-                    .addComponent(jLabel25, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                        .addComponent(jLabel26, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(jLabel24, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addComponent(jLabel24))
                 .addContainerGap(78, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
-                .addContainerGap(16, Short.MAX_VALUE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(labelNomor)
                     .addComponent(jLabel14))
@@ -234,15 +217,7 @@ public class Nota extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(labelStatusBayar)
                     .addComponent(jLabel24))
-                .addGap(18, 18, 18)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(labelSisa)
-                    .addComponent(jLabel26))
-                .addGap(18, 18, 18)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(labelPegawai)
-                    .addComponent(jLabel25))
-                .addGap(19, 19, 19))
+                .addGap(87, 87, 87))
         );
 
         tombolTutup.setText("Tutup");
@@ -277,8 +252,8 @@ public class Nota extends javax.swing.JFrame {
                 .addContainerGap(34, Short.MAX_VALUE)
                 .addComponent(jLabel1)
                 .addGap(33, 33, 33)
-                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(32, 32, 32)
+                .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 314, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(109, 109, 109)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(tombolTutup, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(tombolCetak, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -319,8 +294,8 @@ public class Nota extends javax.swing.JFrame {
             isi.append("Tanggal Masuk   : ").append(jLabel22.getText()).append("\n");
             isi.append("Estimasi Selesai: ").append(jLabel23.getText()).append("\n");
             isi.append("Status Bayar    : ").append(jLabel24.getText()).append("\n");
-            isi.append("Sisa Tagihan    : ").append(jLabel26.getText()).append("\n");
-            isi.append("Pegawai         : ").append(jLabel25.getText()).append("\n");
+            
+            
 
             javax.swing.JTextPane pane = new javax.swing.JTextPane();
             pane.setText(isi.toString());
@@ -369,20 +344,17 @@ public class Nota extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel18;
     private javax.swing.JLabel jLabel19;
     private javax.swing.JLabel jLabel20;
+    private javax.swing.JLabel jLabel21;
     private javax.swing.JLabel jLabel22;
     private javax.swing.JLabel jLabel23;
     private javax.swing.JLabel jLabel24;
-    private javax.swing.JLabel jLabel25;
-    private javax.swing.JLabel jLabel26;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JLabel labelBerat;
     private javax.swing.JLabel labelEstimasi;
     private javax.swing.JLabel labelLayanan;
     private javax.swing.JLabel labelNomor;
-    private javax.swing.JLabel labelPegawai;
     private javax.swing.JLabel labelPelanggan;
-    private javax.swing.JLabel labelSisa;
     private javax.swing.JLabel labelStatusBayar;
     private javax.swing.JLabel labelTanggalMasuk;
     private javax.swing.JLabel labelTeleponAlamat;
